@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "permissions": {
+    "allow": [
+      "Read",
+      "Grep",
+      "Glob",
+      "Edit",
+      "Write(vendor-research/**)",
+      "Bash(ls:*)",
+      "Bash(cat:*)",
+      "Bash(./orchestrate.sh)"
+    ]
+  }
+}

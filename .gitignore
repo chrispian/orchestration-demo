@@ -1,0 +1,10 @@
+# Smoke-test artifacts written by demo runs
+vendor-research/output/*
+!vendor-research/output/.gitkeep
+
+# OS / editor cruft
+.DS_Store
+*.tmp
+*.swp
+.idea/
+.vscode/
